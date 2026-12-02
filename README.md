@@ -64,6 +64,14 @@ Therefore, neither conversion has a valid corresponding argument:
 
 This violates the requirements of `printf()`.
 
+
+
+## ScreenShot (using <a href="https://github.com/zaynkhan100110/CyberShot">CyberShot</a>)
+
+
+![Terminal capture](https://raw.githubusercontent.com/zaynkhan100110/unknown-c-UB/main/unknown-c-UB.png)
+
+
 ## 3. Why Does It Print Unexpected Numbers?
 
 You might see output similar to this (it get's changed every time):
