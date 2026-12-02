@@ -1,4 +1,4 @@
-# Understanding Undefined Behavior in C: A `printf()` Experiment
+# <h1 align="center">Understanding <b>Undefined Behavior</b> in C: <br> A `printf()` Experiment</h1>
 
 This experiment demonstrates what can happen when the format specifiers in `printf()` do not match the arguments supplied to it.
 
