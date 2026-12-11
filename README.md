@@ -239,7 +239,7 @@ The distinction exists because `printf()` receives values, while `scanf()` recei
 
 
 
-### A Human review  
+### A good review  
 from C community in discord <a href="https://discord.gg/KydfXPfpYK" target="_new">See the community</a> from the user `@minneelyyyy`
 
 It’s because the registers that `printf` will grab an `int` from are different from the ones it will grab a `float` from
