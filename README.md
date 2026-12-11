@@ -237,6 +237,21 @@ For `scanf()`:
 
 The distinction exists because `printf()` receives values, while `scanf()` receives pointers to variables where it should store the input.
 
+
+
+### A Human review  
+from C community in discord <a href="https://discord.gg/KydfXPfpYK" target="_new">See the community</a> from the user `@minneelyyyy`
+
+It’s because the registers that `printf` will grab an `int` from are different from the ones it will grab a `float` from
+
+
+this depends on hardware/OS, but assuming x86-64 and Linux, integer arguments will go on the `rdi, rsi, rdx,` … registers, meanwhile floating point arguments go in `float` specific registers `xmm0, xmm1,` …
+
+
+So when you use `%d` `printf` checks the first register it expects an integer in, which will just have <mark>garbage</mark> in it since it won’t have been initialized. But then with `%f` it checks the first `float` register which correctly contains the right `float` value
+
+
+
 ## 9. Final Takeaway
 
 This experiment is useful because it demonstrates that C does not automatically protect programmers from incorrect format specifiers or missing variadic arguments.
@@ -252,5 +267,7 @@ The unexpected integer is not a predictable way to access memory, and the appare
 3. Every conversion specifier must have a corresponding argument.
 4. A successful compilation does not guarantee correct program behavior.
 5. Undefined Behavior can produce different results across executions and systems.
+
+
 
 The most important lesson is that **a program can appear to work while still being fundamentally incorrect.**
